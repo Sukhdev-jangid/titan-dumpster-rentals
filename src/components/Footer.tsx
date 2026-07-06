@@ -1,0 +1,192 @@
+import Link from "next/link";
+
+export default function Footer() {
+  return (
+    <footer className="bg-neutral-950 border-t border-white/5 pt-16 pb-8 px-6 md:px-12 text-white/80">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+        {/* Company Info */}
+        <div className="flex flex-col space-y-4">
+          <div className="flex items-center space-x-2">
+            <svg
+              className="w-9 h-9 text-orange-primary"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2.5}
+                d="M3 7h18l-2 9H5L3 7z"
+                fill="currentColor"
+                fillOpacity="0.15"
+              />
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M8 7v9M12 7v9M16 7v9M2 7h20"
+              />
+              <circle cx="6" cy="19" r="1.5" fill="currentColor" />
+              <circle cx="18" cy="19" r="1.5" fill="currentColor" />
+            </svg>
+            <span className="font-bold text-xl tracking-wider text-white">
+              TITAN <span className="text-orange-primary">DUMPSTERS</span>
+            </span>
+          </div>
+          <p className="text-sm text-muted-text leading-relaxed">
+            Your trusted local partner for premium roll-off dumpster rentals. Proudly serving Jacksonville, NC and surrounding areas with transparent pricing and exceptional service.
+          </p>
+          <div className="flex space-x-3 pt-2">
+            <span className="bg-white/5 border border-white/10 text-xs font-semibold px-3 py-1 rounded text-orange-primary uppercase tracking-wider">
+              Veteran-Owned
+            </span>
+            <span className="bg-white/5 border border-white/10 text-xs font-semibold px-3 py-1 rounded text-white uppercase tracking-wider">
+              Licensed & Insured
+            </span>
+          </div>
+        </div>
+
+        {/* Quick Links */}
+        <div>
+          <h3 className="font-bold text-white uppercase tracking-wider text-sm mb-6">Quick Links</h3>
+          <ul className="space-y-3 text-sm">
+            <li>
+              <Link href="/" className="hover:text-orange-primary transition-colors">
+                Home
+              </Link>
+            </li>
+            <li>
+              <Link href="/#pricing" className="hover:text-orange-primary transition-colors">
+                Dumpster Rentals
+              </Link>
+            </li>
+            <li>
+              <Link href="/service-area/onslow-county-nc/jacksonville" className="hover:text-orange-primary transition-colors">
+                Jacksonville Service Area
+              </Link>
+            </li>
+            <li>
+              <Link href="/about" className="hover:text-orange-primary transition-colors">
+                About Us
+              </Link>
+            </li>
+            <li>
+              <Link href="/contact-us" className="hover:text-orange-primary transition-colors">
+                Contact Us
+              </Link>
+            </li>
+          </ul>
+        </div>
+
+        {/* Dumpster Sizes */}
+        <div>
+          <h3 className="font-bold text-white uppercase tracking-wider text-sm mb-6">Our Services</h3>
+          <ul className="space-y-3 text-sm">
+            <li>
+              <Link href="/#pricing" className="hover:text-orange-primary transition-colors">
+                15 Yard Dumpster Rental
+              </Link>
+            </li>
+            <li>
+              <Link href="/#pricing" className="hover:text-orange-primary transition-colors">
+                20 Yard Dumpster Rental
+              </Link>
+            </li>
+            <li>
+              <Link href="/#pricing" className="hover:text-orange-primary transition-colors">
+                Load & Go Dumpster Rental
+              </Link>
+            </li>
+            <li>
+              <Link href="/#what-we-take" className="hover:text-orange-primary transition-colors">
+                What We Take (Accepted Items)
+              </Link>
+            </li>
+          </ul>
+        </div>
+
+        {/* Contact info */}
+        <div>
+          <h3 className="font-bold text-white uppercase tracking-wider text-sm mb-6">Contact Us</h3>
+          <ul className="space-y-4 text-sm">
+            <li className="flex items-start space-x-3">
+              <svg
+                className="w-5 h-5 text-orange-primary shrink-0 mt-0.5"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                />
+              </svg>
+              <span>Jacksonville, NC & 50-Mile Delivery Radius</span>
+            </li>
+            <li className="flex items-center space-x-3">
+              <svg
+                className="w-5 h-5 text-orange-primary shrink-0"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+                />
+              </svg>
+              <a href="tel:9105550199" className="hover:text-orange-primary transition-colors">
+                (910) 555-0199
+              </a>
+            </li>
+            <li className="flex items-center space-x-3">
+              <svg
+                className="w-5 h-5 text-orange-primary shrink-0"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                />
+              </svg>
+              <a href="mailto:info@titandumsterrentals.com" className="hover:text-orange-primary transition-colors">
+                info@titandumsterrentals.com
+              </a>
+            </li>
+            <li className="text-xs text-muted-text border-t border-white/5 pt-4 mt-2">
+              <div className="font-semibold text-white/90 mb-1">Service Hours:</div>
+              <div>Mon - Sat: 7:00 AM - 6:00 PM</div>
+              <div>Sunday: Closed</div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div className="max-w-7xl mx-auto border-t border-white/5 pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-muted-text">
+        <p>© {new Date().getFullYear()} Titan Dumpsters. All rights reserved.</p>
+        <p className="mt-2 md:mt-0">
+          Designed with veterans in mind. Built locally in North Carolina.
+        </p>
+      </div>
+    </footer>
+  );
+}
